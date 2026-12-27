@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Karty</string>
+    <string name="choose_folder">Choose folder</string>
+    <string name="no_folder">Choose the folder where your card images are kept. Pick an existing one or create a new one, for example Pictures/Karty.</string>
+    <string name="no_images">No images yet. Add one from your files with + or take a photo.</string>
+    <string name="add_image">Add image from files</string>
+    <string name="take_photo">Take photo</string>
+    <string name="change_folder">Change folder</string>
+    <string name="enlarged_image">Enlarged image</string>
+    <string name="no_camera">No camera app found</string>
+    <string name="save_failed">Could not save %1$d image(s)</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="name">Name</string>
+    <string name="delete_title">Delete “%1$s”?</string>
+    <string name="delete_text">The image file will be removed from the folder.</string>
+    <string name="rename_failed">Could not rename. A file with that name may already exist.</string>
+    <string name="delete_failed">Could not delete the image</string>
+</resources>

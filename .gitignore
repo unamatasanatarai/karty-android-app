@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------------------
+# macOS
+# ---------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+# Custom folder icon file: literally "Icon" followed by a carriage return
+Icon[]
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ---------------------------------------------------------------------------
+# Gradle / Kotlin
+# ---------------------------------------------------------------------------
+.gradle/
+build/
+.kotlin/
+# The wrapper jar must stay committed so ./gradlew works on a fresh clone
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---------------------------------------------------------------------------
+# Android build outputs
+# ---------------------------------------------------------------------------
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.idsig
+*.class
+output-metadata.json
+/app/release/
+/app/debug/
+*.hprof
+
+# ---------------------------------------------------------------------------
+# Signing keys and secrets (never commit)
+# ---------------------------------------------------------------------------
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+*.password
+.env
+.env.*
+google-services.json
+
+# ---------------------------------------------------------------------------
+# IDEs / editors
+# ---------------------------------------------------------------------------
+.idea/
+*.iml
+.navigation/
+.vscode/
+*.swp
+*~
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+*.log
